@@ -1,0 +1,50 @@
+.task-container {
+  background: white;
+  padding: 24px 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 420px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 16px;
+}
+
+.add-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-section input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-section button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-section button:hover {
+  background-color: #2980b9;
+}
+
+.filter {
+  margin-top: 12px;
+  color: #555;
+  font-size: 14px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 16px;
+}

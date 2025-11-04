@@ -1,0 +1,26 @@
+<div class="task-container">
+  <h2>📝 Task List</h2>
+
+  <div class="add-section">
+    <input [(ngModel)]="newTitle" placeholder="Task title" />
+    <input [(ngModel)]="newDescription" placeholder="Task description" />
+    <button (click)="addTask()">Add</button>
+  </div>
+
+  <div class="filter">
+    <label>
+      <input type="checkbox" [(ngModel)]="showOnlyUndone" (change)="refreshTasks()" />
+      Show only undone tasks
+    </label>
+  </div>
+
+  <ul>
+    <app-task-item
+      *ngFor="let task of tasks; let i = index"
+      [task]="task"
+      [index]="i"
+      (remove)="onRemoveTask($event)"
+      (toggleDone)="onToggleDone($event)">
+    </app-task-item>
+  </ul>
+</div>

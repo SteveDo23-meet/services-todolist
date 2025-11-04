@@ -1,0 +1,8 @@
+<li [class.done]="task.done">
+  <div>
+    <input type="checkbox" [checked]="task.done" (change)="toggleTask()" />
+    <strong>{{ task.title }}</strong>
+    <p>{{ task.description }}</p>
+  </div>
+  <button (click)="deleteTask()">✖</button>
+</li>
